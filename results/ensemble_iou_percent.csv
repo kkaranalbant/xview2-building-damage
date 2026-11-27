@@ -1,0 +1,10 @@
+event,model,background,destroyed,major_damage,minor_damage,no_damage,foreground_miou,damage_only_miou
+Tümü,Model 4,97.24,42.94,9.86,3.41,61.38,29.40,18.74
+Tümü,Model 5,97.27,27.45,26.28,3.33,59.88,29.24,19.02
+Tümü,Ortak,97.47,40.38,24.58,4.10,62.46,32.88,23.02
+hurricane-florence,Model 4,99.03,4.47,14.45,4.74,51.07,18.68,7.89
+hurricane-florence,Model 5,99.05,1.58,36.55,4.53,52.33,23.75,14.22
+hurricane-florence,Ortak,99.10,6.20,34.19,5.32,53.61,24.83,15.24
+palu-tsunami,Model 4,91.23,46.21,0.08,0.00,64.62,27.73,15.43
+palu-tsunami,Model 5,91.33,29.26,2.17,0.00,62.06,23.37,10.47
+palu-tsunami,Ortak,92.00,42.57,0.90,0.00,65.15,27.16,14.49

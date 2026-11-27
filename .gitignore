@@ -1,0 +1,12 @@
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
+data/train/
+data/test/
+data/processed/masks/
+checkpoints/
+decoded_cache*/
+*.pth
+*.pt
+*.zip

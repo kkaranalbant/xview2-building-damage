@@ -1,0 +1,4 @@
+event,background,no_damage,minor_damage,major_damage,destroyed,foreground_miou,damage_only_miou
+hurricane-florence,99.55,81.93,70.33,69.83,19.07,60.29,53.08
+palu-tsunami,95.80,82.07,0.00,43.97,66.10,48.03,36.69
+Tümü,98.70,82.03,70.16,61.04,64.96,69.55,65.39

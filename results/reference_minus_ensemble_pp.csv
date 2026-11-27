@@ -1,0 +1,4 @@
+event,background,no_damage,minor_damage,major_damage,destroyed,foreground_miou,damage_only_miou
+Tümü,1.22,19.57,66.06,36.46,24.57,36.67,42.36
+hurricane-florence,0.45,28.32,65.01,35.64,12.87,35.46,37.84
+palu-tsunami,3.80,16.91,0.00,43.07,23.53,20.88,22.20

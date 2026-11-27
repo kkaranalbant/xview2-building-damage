@@ -1,0 +1,14 @@
+jupyterlab
+ipython
+numpy
+pandas
+Pillow
+matplotlib
+seaborn
+opencv-python-headless
+shapely
+scipy
+tqdm
+torch
+torchvision
+requests
